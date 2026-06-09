@@ -1,0 +1,24 @@
+# Personal / sensitive config — NEVER commit these
+config/profile.json
+config/resume.md
+config/resume.pdf
+config/*.pdf
+config/seek_session.json
+
+# Output data — job records, cover letters, screenshots
+output/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.env
+
+# macOS
+.DS_Store

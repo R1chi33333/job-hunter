@@ -1,0 +1,41 @@
+{
+  "keywords": [
+    "VR Developer",
+    "Unity Developer",
+    "XR Developer",
+    "AI Engineer",
+    "Game Developer",
+    "Gameplay Programmer",
+    "Machine Learning Engineer",
+    "Software Engineer"
+  ],
+  "location": "Auckland",
+  "include_remote": true,
+  "min_score": 6,
+  "max_jobs_per_run": 100,
+
+  "target_companies": [
+    {
+      "name": "RocketWerkz",
+      "careers_url": "https://rocketwerkz.recruitee.com/",
+      "source": "company_direct"
+    },
+    {
+      "name": "PikPok",
+      "careers_url": "https://pikpok.com/careers/",
+      "source": "company_direct"
+    },
+    {
+      "name": "Weta Digital",
+      "careers_url": "https://wetafx.co.nz/careers",
+      "source": "company_direct"
+    },
+    {
+      "name": "Grinding Gear Games",
+      "careers_url": "https://www.grindinggear.com/about/jobs",
+      "source": "company_direct"
+    }
+  ],
+
+  "platforms": ["seek", "indeed", "company_direct"]
+}

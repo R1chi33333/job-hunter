@@ -1,0 +1,10 @@
+{
+  "name": "Your Name",
+  "email": "your@email.com",
+  "phone": "+64 000 000 0000",
+  "location": "Auckland, New Zealand",
+  "portfolio": "https://your-portfolio.github.io",
+  "github": "https://github.com/yourusername",
+  "linkedin": "https://linkedin.com/in/yourprofile",
+  "email_signature": "Your Name\n+64 000 000 0000 | your@email.com\nhttps://your-portfolio.github.io"
+}
